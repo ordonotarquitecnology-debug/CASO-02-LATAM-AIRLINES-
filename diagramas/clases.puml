@@ -1,0 +1,37 @@
+@startuml
+hide empty members
+class Boleto
+class Tramo
+class Cotizacion
+class Solicitud {
+  nuevaVersion(estado)
+}
+class VersionSolicitud {
+  agregar(tramo, cotizacion, ahora)
+  cargo()
+  total()
+}
+class DetalleVersion {
+  diferencia()
+}
+class LiquidacionService
+interface RepositorioLiquidacion
+class PdoRepositorio
+abstract class Reporte {
+  totales()
+  {abstract} generar()
+}
+class ReporteHtml
+class ReporteCsv
+Boleto "1" -- "1..*" Tramo
+Tramo "1" <-- "0..*" Cotizacion
+Boleto "1" -- "0..*" Solicitud
+Solicitud "1" *-- "1..*" VersionSolicitud
+VersionSolicitud "1" *-- "1..*" DetalleVersion
+DetalleVersion "0..*" --> "1" Tramo
+DetalleVersion "0..*" --> "1" Cotizacion
+LiquidacionService ..> RepositorioLiquidacion
+RepositorioLiquidacion <|.. PdoRepositorio
+Reporte <|-- ReporteHtml
+Reporte <|-- ReporteCsv
+@enduml

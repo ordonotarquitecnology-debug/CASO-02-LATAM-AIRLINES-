@@ -1,0 +1,9 @@
+@startuml
+hide empty members
+abstract class Reporte {
+ totales()
+ {abstract} generar()
+}
+Reporte <|-- ReporteHtml
+Reporte <|-- ReporteCsv
+@enduml

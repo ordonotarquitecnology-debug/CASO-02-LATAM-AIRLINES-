@@ -1,0 +1,22 @@
+@startuml
+actor Supervisor
+Supervisor -> SolicitudControlador : POST procesar (version, clave)
+SolicitudControlador -> LiquidacionService : procesar()
+LiquidacionService -> PdoRepositorio : solicitud(id) y control de acceso
+LiquidacionService -> PdoRepositorio : transaccion()
+PdoRepositorio -> MySQL : BEGIN
+PdoRepositorio -> MySQL : SELECT solicitud FOR UPDATE
+PdoRepositorio -> MySQL : buscar envio por cuenta y clave
+alt clave ya registrada con los mismos datos
+  LiquidacionService --> SolicitudControlador : comprobante anterior
+else clave con otros datos o versión antigua
+  LiquidacionService --> SolicitudControlador : 409
+else confirmación válida
+  PdoRepositorio -> MySQL : SELECT tramos y cotizaciones FOR UPDATE
+  LiquidacionService -> VersionSolicitud : agregar() y total()
+  PdoRepositorio -> MySQL : versión, detalle, precios, historial, envio
+  PdoRepositorio -> MySQL : COMMIT
+  LiquidacionService --> SolicitudControlador : comprobante
+end
+note over PdoRepositorio, MySQL : ante cualquier error se ejecuta rollBack()
+@enduml

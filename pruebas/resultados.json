@@ -1,0 +1,615 @@
+{
+    "P01": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "confirmada",
+                        "version": 2
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "120.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "115.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 2,
+                        "detalles": 4,
+                        "historial": 2,
+                        "envios": 1
+                    }
+                ]
+            }
+        ],
+        "real": "HTTP 200, versión 2, cargo 25.00, total 55.00",
+        "ok": true
+    },
+    "P02": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "confirmada",
+                        "version": 2
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "130.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 2,
+                        "detalles": 4,
+                        "historial": 2,
+                        "envios": 1
+                    }
+                ]
+            }
+        ],
+        "real": "HTTP 200, versión 2, cargo 0.00, total 0.00",
+        "ok": true
+    },
+    "P03": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "real": "HTTP 409, sin cambios",
+        "ok": true
+    },
+    "P04": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "real": "Sur HTTP 403, autor HTTP 403, CSV de Sur sin la solicitud 101",
+        "ok": true
+    },
+    "P05": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "confirmada",
+                        "version": 2
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "120.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "115.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 2,
+                        "detalles": 4,
+                        "historial": 2,
+                        "envios": 1
+                    }
+                ]
+            }
+        ],
+        "real": "fallo HTTP 500, revertido sí, reintento HTTP 200, total 55.00",
+        "ok": true
+    },
+    "P06": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "confirmada",
+                        "version": 2
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "120.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "115.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 2,
+                        "detalles": 4,
+                        "historial": 2,
+                        "envios": 1
+                    }
+                ]
+            }
+        ],
+        "real": "reenvío HTTP 200 comprobante 0D6C65F33E, contenido distinto HTTP 409",
+        "ok": true
+    },
+    "P07": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "confirmada",
+                        "version": 2
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "120.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "115.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 2,
+                        "detalles": 4,
+                        "historial": 2,
+                        "envios": 1
+                    }
+                ]
+            }
+        ],
+        "real": "HTTP 200 y 409, 1 confirmación en historial, HTML y CSV con total 55.00",
+        "ok": true
+    },
+    "F01": {
+        "antes": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 1,
+                        "detalles": 2,
+                        "historial": 1,
+                        "envios": 0
+                    }
+                ]
+            }
+        ],
+        "despues": [
+            {
+                "sql": "SELECT id, estado, version FROM solicitud ORDER BY id",
+                "filas": [
+                    {
+                        "id": 101,
+                        "estado": "revision",
+                        "version": 1
+                    },
+                    {
+                        "id": 102,
+                        "estado": "confirmada",
+                        "version": 5
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT codigo, precio FROM tramo WHERE boleto_id = 4 ORDER BY id",
+                "filas": [
+                    {
+                        "codigo": "T1",
+                        "precio": "90.00"
+                    },
+                    {
+                        "codigo": "T2",
+                        "precio": "140.00"
+                    }
+                ]
+            },
+            {
+                "sql": "SELECT (SELECT COUNT(*) FROM solicitud_version) versiones, (SELECT COUNT(*) FROM version_detalle) detalles, (SELECT COUNT(*) FROM historial) historial, (SELECT COUNT(*) FROM envio) envios",
+                "filas": [
+                    {
+                        "versiones": 6,
+                        "detalles": 7,
+                        "historial": 6,
+                        "envios": 4
+                    }
+                ]
+            }
+        ],
+        "real": "HTTP 200, 200, 200, 200, versiones 1 a 5 conservadas",
+        "ok": true
+    }
+}

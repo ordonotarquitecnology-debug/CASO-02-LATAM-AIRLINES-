@@ -1,0 +1,4 @@
+@startuml
+hide empty members
+Tramo "1" <-- "0..*" Cotizacion : tramo
+@enduml

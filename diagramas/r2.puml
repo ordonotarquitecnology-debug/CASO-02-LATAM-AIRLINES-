@@ -1,0 +1,5 @@
+@startuml
+hide empty members
+Solicitud "1" *-- "1..*" VersionSolicitud : nuevaVersion()
+VersionSolicitud "1" *-- "1..*" DetalleVersion : agregar()
+@enduml

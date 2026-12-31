@@ -1,0 +1,14 @@
+{
+    "name": "ordonotarqui/liquidacion-itinerario",
+    "description": "Liquidación por cambio de itinerario",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}

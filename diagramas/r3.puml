@@ -1,0 +1,6 @@
+@startuml
+hide empty members
+interface RepositorioLiquidacion
+LiquidacionService ..> RepositorioLiquidacion
+RepositorioLiquidacion <|.. PdoRepositorio
+@enduml

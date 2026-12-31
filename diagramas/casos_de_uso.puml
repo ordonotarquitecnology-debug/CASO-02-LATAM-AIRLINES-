@@ -1,0 +1,23 @@
+@startuml
+left to right direction
+actor Operador
+actor Supervisor
+actor Auditor
+rectangle "Liquidación por cambio de itinerario" {
+  usecase "Registrar propuesta" as R
+  usecase "Enviar o corregir y reenviar" as E
+  usecase "Confirmar propuesta" as C
+  usecase "Devolver con motivo" as D
+  usecase "Consultar historial" as H
+  usecase "Consultar resumen por sede y fecha" as Q
+  usecase "Descargar CSV" as V
+}
+Operador --> R
+Operador --> E
+Operador --> H
+Supervisor --> C
+Supervisor --> D
+Supervisor --> H
+Auditor --> Q
+Auditor --> V
+@enduml
